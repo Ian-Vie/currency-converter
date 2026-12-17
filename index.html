@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currency Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Currency Converter</h1>
+      <p class="subtitle">Real-time exchange rates</p>
+    </header>
+
+    <form id="converter-form">
+      <div class="field">
+        <label for="amount">Amount</label>
+        <input type="number" id="amount" value="100" min="0" step="any" required>
+        <div class="quick-amounts">
+          <button type="button" class="chip" data-amount="10">10</button>
+          <button type="button" class="chip" data-amount="50">50</button>
+          <button type="button" class="chip" data-amount="100">100</button>
+          <button type="button" class="chip" data-amount="500">500</button>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="from-currency">From</label>
+          <select id="from-currency"></select>
+        </div>
+
+        <button type="button" id="swap-btn" title="Swap currencies">⇄</button>
+
+        <div class="field">
+          <label for="to-currency">To</label>
+          <select id="to-currency"></select>
+        </div>
+      </div>
+
+      <button type="submit" id="convert-btn">Convert</button>
+    </form>
+
+    <p id="error-msg" class="hidden"></p>
+
+    <section id="result-box" class="hidden">
+      <p id="result-label">Converted amount</p>
+      <p id="result-value"></p>
+      <p id="rate-info"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
